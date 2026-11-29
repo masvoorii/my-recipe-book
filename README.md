@@ -1,2 +1,2 @@
-# my-repice-book
+# my-recipe-book
 Untuk saat ini baru Yogurt Stroberi aja sih
